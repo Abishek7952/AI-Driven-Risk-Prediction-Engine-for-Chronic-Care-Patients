@@ -1,4 +1,7 @@
 # AI-Driven Risk Prediction Engine for Chronic Care Patients
+<img width="1703" height="855" alt="image" src="https://github.com/user-attachments/assets/4531bbd6-603a-456f-af5b-5a267aa7bf2c" />
+<img width="1608" height="800" alt="image" src="https://github.com/user-attachments/assets/7b91116e-eb7a-4787-a78c-a02001f1aef9" />
+
 
 ## Overview
 
